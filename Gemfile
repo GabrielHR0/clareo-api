@@ -59,7 +59,7 @@ gem "sidekiq", "~> 8.1"
 
 gem "rack-attack", "~> 6.8"
 
-gem "redis", "~> 6.0"
+gem "redis", "~> 6.1"
 
 gem "dotenv-rails", "~> 3.2"
 
